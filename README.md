@@ -4,7 +4,7 @@ I fly as **CMDR Cali** in Elite Dangerous. I build game mods and browser tools, 
 
 ## [Cloudwright](https://sameltourist.github.io/Cloudwright/)
 
-[![A dust storm rolls towards a settlement in Elite Dangerous: Odyssey](https://raw.githubusercontent.com/SamElTourist/Cloudwright/main/docs/images/sandstorm-settlement.jpg)](https://sameltourist.github.io/Cloudwright/)
+[![Cloudwright - lightning over the cockpit](https://raw.githubusercontent.com/SamElTourist/Cloudwright/main/docs/images/banner.jpg)](https://sameltourist.github.io/Cloudwright/)
 
 I started Cloudwright with auroras. Now you can spot a storm from orbit, fly through the clouds and watch rain gather on your canopy. The weather depends on the planet you're visiting.
 
