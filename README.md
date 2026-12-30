@@ -1,7 +1,5 @@
 # Hi, I'm Sam
 
-I fly as **CMDR Cali** in Elite Dangerous. I build game mods and browser tools, usually because there's something I want to do that I can't quite do yet.
-
 ## [Cloudwright](https://sameltourist.github.io/Cloudwright/)
 
 [![Cloudwright - lightning over the cockpit](https://raw.githubusercontent.com/SamElTourist/Cloudwright/main/docs/images/banner.jpg)](https://sameltourist.github.io/Cloudwright/)
